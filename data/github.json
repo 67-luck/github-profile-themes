@@ -1,10 +1,66 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-11-30T10:33:30.721393+00:00",
+  "generated_at": "2026-12-01T18:03:11.172367+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 168,
+  "contributions": 172,
   "merged_prs": [
+    {
+      "number": 1704,
+      "title": "fix: send context headers with REST batch uploads",
+      "url": "https://github.com/qdrant/qdrant-client/pull/1704",
+      "mergedAt": "2026-12-01T14:35:27Z",
+      "repository": {
+        "nameWithOwner": "qdrant/qdrant-client",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "qdrant"
+        }
+      }
+    },
+    {
+      "number": 6786,
+      "title": "fix(text): leave dotted number sequences whole in expand_numbers",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6786",
+      "mergedAt": "2026-12-01T02:49:14Z",
+      "repository": {
+        "nameWithOwner": "pipecat-ai/pipecat",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "pipecat-ai"
+        }
+      }
+    },
+    {
+      "number": 6785,
+      "title": "fix(text): strip markdown inside blockquotes and nested quote markers",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6785",
+      "mergedAt": "2026-12-01T02:48:09Z",
+      "repository": {
+        "nameWithOwner": "pipecat-ai/pipecat",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "pipecat-ai"
+        }
+      }
+    },
+    {
+      "number": 2588,
+      "title": "fix(extraction): keep RegexExtractionStrategy patterns through dump()/load()",
+      "url": "https://github.com/unclecode/crawl4ai/pull/2588",
+      "mergedAt": "2026-11-30T11:19:25Z",
+      "repository": {
+        "nameWithOwner": "unclecode/crawl4ai",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "unclecode"
+        }
+      }
+    },
     {
       "number": 3994,
       "title": "fix(formatter): drop an empty system prompt in AnthropicMultiAgentFormatter",
@@ -357,6 +413,9 @@
     }
   ],
   "projects": {
+    "qdrant/qdrant-client": 1,
+    "pipecat-ai/pipecat": 2,
+    "unclecode/crawl4ai": 1,
     "agentscope-ai/agentscope": 4,
     "livekit/agents": 1,
     "docling-project/docling": 2,
