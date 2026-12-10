@@ -1,10 +1,38 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-09T13:35:13.974668+00:00",
+  "generated_at": "2026-12-10T15:58:43.216295+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 175,
+  "contributions": 179,
   "merged_prs": [
+    {
+      "number": 12399,
+      "title": "fix(providers): normalize trailing Docker Model Runner base URL slashes",
+      "url": "https://github.com/promptfoo/promptfoo/pull/12399",
+      "mergedAt": "2026-12-10T11:09:13Z",
+      "repository": {
+        "nameWithOwner": "promptfoo/promptfoo",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "promptfoo"
+        }
+      }
+    },
+    {
+      "number": 12398,
+      "title": "fix(providers): normalize trailing LocalAI base URL slashes",
+      "url": "https://github.com/promptfoo/promptfoo/pull/12398",
+      "mergedAt": "2026-12-10T05:46:51Z",
+      "repository": {
+        "nameWithOwner": "promptfoo/promptfoo",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "promptfoo"
+        }
+      }
+    },
     {
       "number": 1704,
       "title": "fix: send context headers with REST batch uploads",
@@ -413,6 +441,7 @@
     }
   ],
   "projects": {
+    "promptfoo/promptfoo": 4,
     "qdrant/qdrant-client": 1,
     "pipecat-ai/pipecat": 2,
     "unclecode/crawl4ai": 1,
@@ -425,7 +454,6 @@
     "neuml/txtai": 1,
     "PrefectHQ/fastmcp": 5,
     "Significant-Gravitas/AutoGPT": 1,
-    "promptfoo/promptfoo": 2,
     "openclaw/openclaw": 2
   }
 }
