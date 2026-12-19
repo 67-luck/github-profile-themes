@@ -1,10 +1,220 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-18T07:09:52.916578+00:00",
+  "generated_at": "2026-12-19T06:55:46.822203+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 236,
+  "contributions": 346,
   "merged_prs": [
+    {
+      "number": 6074,
+      "title": "fix(filter): use local day boundaries for date comparisons",
+      "url": "https://github.com/kanboard/kanboard/pull/6074",
+      "mergedAt": "2026-12-19T01:50:39Z",
+      "repository": {
+        "nameWithOwner": "kanboard/kanboard",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "kanboard"
+        }
+      }
+    },
+    {
+      "number": 4818,
+      "title": "[Core] Keep elapsed days when formatting long wait times",
+      "url": "https://github.com/pyload/pyload/pull/4818",
+      "mergedAt": "2026-12-19T00:02:07Z",
+      "repository": {
+        "nameWithOwner": "pyload/pyload",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "pyload"
+        }
+      }
+    },
+    {
+      "number": 1527,
+      "title": "fix(mcp): decode exact result metadata without rounding progress tokens",
+      "url": "https://github.com/mark3labs/mcp-go/pull/1527",
+      "mergedAt": "2026-12-18T20:13:05Z",
+      "repository": {
+        "nameWithOwner": "mark3labs/mcp-go",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "mark3labs"
+        }
+      }
+    },
+    {
+      "number": 9402,
+      "title": "Keep adjacent paragraphs and line breaks apart in reading time estimates",
+      "url": "https://github.com/wallabag/wallabag/pull/9402",
+      "mergedAt": "2026-12-18T19:46:00Z",
+      "repository": {
+        "nameWithOwner": "wallabag/wallabag",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "wallabag"
+        }
+      }
+    },
+    {
+      "number": 6620,
+      "title": "Fix style parsing for escaped quotes before semicolons",
+      "url": "https://github.com/zauberzeug/nicegui/pull/6620",
+      "mergedAt": "2026-12-18T14:39:18Z",
+      "repository": {
+        "nameWithOwner": "zauberzeug/nicegui",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "zauberzeug"
+        }
+      }
+    },
+    {
+      "number": 5844,
+      "title": "fix(logs): separate logfmt fields on tabs outside quoted values",
+      "url": "https://github.com/amir20/dozzle/pull/5844",
+      "mergedAt": "2026-12-18T14:07:19Z",
+      "repository": {
+        "nameWithOwner": "amir20/dozzle",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "amir20"
+        }
+      }
+    },
+    {
+      "number": 6791,
+      "title": "fix(markdown): keep nested code fences inside fenced examples",
+      "url": "https://github.com/usememos/memos/pull/6791",
+      "mergedAt": "2026-12-18T11:00:49Z",
+      "repository": {
+        "nameWithOwner": "usememos/memos",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "usememos"
+        }
+      }
+    },
+    {
+      "number": 2590,
+      "title": "fix(proxy): split proxy URL credentials at the last \"@\"",
+      "url": "https://github.com/unclecode/crawl4ai/pull/2590",
+      "mergedAt": "2026-12-18T10:50:32Z",
+      "repository": {
+        "nameWithOwner": "unclecode/crawl4ai",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "unclecode"
+        }
+      }
+    },
+    {
+      "number": 1352,
+      "title": "fix: include the final valid start when sampling training masks",
+      "url": "https://github.com/SWivid/F5-TTS/pull/1352",
+      "mergedAt": "2026-12-18T10:40:53Z",
+      "repository": {
+        "nameWithOwner": "SWivid/F5-TTS",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "SWivid"
+        }
+      }
+    },
+    {
+      "number": 905,
+      "title": "Preserve parentheses in ISP names on shared results",
+      "url": "https://github.com/librespeed/speedtest/pull/905",
+      "mergedAt": "2026-12-18T10:36:23Z",
+      "repository": {
+        "nameWithOwner": "librespeed/speedtest",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "librespeed"
+        }
+      }
+    },
+    {
+      "number": 557,
+      "title": "fix(query): skip media hashing and cache flush when caching is disabled",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/557",
+      "mergedAt": "2026-12-18T10:26:13Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 3476,
+      "title": "Keep contact initials complete when names contain extra whitespace",
+      "url": "https://github.com/akaunting/akaunting/pull/3476",
+      "mergedAt": "2026-12-18T10:23:45Z",
+      "repository": {
+        "nameWithOwner": "akaunting/akaunting",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "akaunting"
+        }
+      }
+    },
+    {
+      "number": 5004,
+      "title": "Import - Respect false and zero in the Wachete Dynamic Wachet column",
+      "url": "https://github.com/dgtlmoon/changedetection.io/pull/5004",
+      "mergedAt": "2026-12-18T09:56:08Z",
+      "repository": {
+        "nameWithOwner": "dgtlmoon/changedetection.io",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "dgtlmoon"
+        }
+      }
+    },
+    {
+      "number": 5386,
+      "title": "fix(client): validate the clear_documents timeout before sending DELETE",
+      "url": "https://github.com/HKUDS/LightRAG/pull/5386",
+      "mergedAt": "2026-12-18T09:00:02Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/LightRAG",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 484,
+      "title": "fix(form-renderer): clear the stored signature when the canvas is cleared",
+      "url": "https://github.com/heyform/heyform/pull/484",
+      "mergedAt": "2026-12-18T07:34:35Z",
+      "repository": {
+        "nameWithOwner": "heyform/heyform",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "heyform"
+        }
+      }
+    },
     {
       "number": 12399,
       "title": "fix(providers): normalize trailing Docker Model Runner base URL slashes",
@@ -441,15 +651,28 @@
     }
   ],
   "projects": {
+    "kanboard/kanboard": 1,
+    "pyload/pyload": 1,
+    "mark3labs/mcp-go": 1,
+    "wallabag/wallabag": 1,
+    "zauberzeug/nicegui": 1,
+    "amir20/dozzle": 1,
+    "usememos/memos": 1,
+    "unclecode/crawl4ai": 2,
+    "SWivid/F5-TTS": 1,
+    "librespeed/speedtest": 1,
+    "HKUDS/RAG-Anything": 1,
+    "akaunting/akaunting": 1,
+    "dgtlmoon/changedetection.io": 1,
+    "HKUDS/LightRAG": 2,
+    "heyform/heyform": 1,
     "promptfoo/promptfoo": 4,
     "qdrant/qdrant-client": 1,
     "pipecat-ai/pipecat": 2,
-    "unclecode/crawl4ai": 1,
     "agentscope-ai/agentscope": 4,
     "livekit/agents": 1,
     "docling-project/docling": 2,
     "bytedance/deer-flow": 4,
-    "HKUDS/LightRAG": 1,
     "deepset-ai/haystack": 2,
     "neuml/txtai": 1,
     "PrefectHQ/fastmcp": 5,
