@@ -1,10 +1,38 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-19T06:55:46.822203+00:00",
+  "generated_at": "2026-12-20T07:03:35.968670+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 346,
+  "contributions": 353,
   "merged_prs": [
+    {
+      "number": 1989,
+      "title": "fix(maintenance): account for minutes when checking the previous day",
+      "url": "https://github.com/TwiN/gatus/pull/1989",
+      "mergedAt": "2026-12-19T18:20:47Z",
+      "repository": {
+        "nameWithOwner": "TwiN/gatus",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "TwiN"
+        }
+      }
+    },
+    {
+      "number": 3750,
+      "title": "Handle malformed numeric values with unit suffixes in from_units",
+      "url": "https://github.com/sabnzbd/sabnzbd/pull/3750",
+      "mergedAt": "2026-12-19T15:09:40Z",
+      "repository": {
+        "nameWithOwner": "sabnzbd/sabnzbd",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "sabnzbd"
+        }
+      }
+    },
     {
       "number": 6074,
       "title": "fix(filter): use local day boundaries for date comparisons",
@@ -651,6 +679,8 @@
     }
   ],
   "projects": {
+    "TwiN/gatus": 1,
+    "sabnzbd/sabnzbd": 1,
     "kanboard/kanboard": 1,
     "pyload/pyload": 1,
     "mark3labs/mcp-go": 1,
