@@ -1,10 +1,24 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-21T07:50:58.455488+00:00",
+  "generated_at": "2026-12-22T07:55:58.842778+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 360,
+  "contributions": 367,
   "merged_prs": [
+    {
+      "number": 5465,
+      "title": "fix(pipeline): read multimodal metadata as one JSONL record",
+      "url": "https://github.com/HKUDS/LightRAG/pull/5465",
+      "mergedAt": "2026-12-21T17:26:33Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/LightRAG",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
     {
       "number": 11416,
       "title": "fix(markdown): parses inline math after paired backslashes",
@@ -707,6 +721,7 @@
     }
   ],
   "projects": {
+    "HKUDS/LightRAG": 3,
     "assistant-ui/assistant-ui": 1,
     "serengil/deepface": 1,
     "TwiN/gatus": 1,
@@ -724,7 +739,6 @@
     "HKUDS/RAG-Anything": 1,
     "akaunting/akaunting": 1,
     "dgtlmoon/changedetection.io": 1,
-    "HKUDS/LightRAG": 2,
     "heyform/heyform": 1,
     "promptfoo/promptfoo": 4,
     "qdrant/qdrant-client": 1,
