@@ -1,10 +1,108 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-22T07:55:58.842778+00:00",
+  "generated_at": "2026-12-23T07:48:17.857494+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 367,
+  "contributions": 378,
   "merged_prs": [
+    {
+      "number": 569,
+      "title": "fix(parser): keep usable MinerU results when reading UTF-8 sidecars",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/569",
+      "mergedAt": "2026-12-23T06:08:27Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 565,
+      "title": "fix(token_budget): skip commented-out rows when truncating HTML tables",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/565",
+      "mergedAt": "2026-12-23T06:08:27Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 564,
+      "title": "fix(utils): preserve dash-only data rows in continued Markdown tables",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/564",
+      "mergedAt": "2026-12-23T06:08:27Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 577,
+      "title": "fix(batch): retry empty parser results on incremental runs",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/577",
+      "mergedAt": "2026-12-23T06:08:26Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 576,
+      "title": "fix(parser): resolve local Markdown images with query strings and fragments",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/576",
+      "mergedAt": "2026-12-23T06:08:26Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 570,
+      "title": "fix(token-budget): keep Unicode separators inside Markdown table cells",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/570",
+      "mergedAt": "2026-12-23T06:08:26Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 563,
+      "title": "fix(query): handle pathlib paths in multimodal cache keys",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/563",
+      "mergedAt": "2026-12-23T06:08:26Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
     {
       "number": 5465,
       "title": "fix(pipeline): read multimodal metadata as one JSONL record",
@@ -721,6 +819,7 @@
     }
   ],
   "projects": {
+    "HKUDS/RAG-Anything": 8,
     "HKUDS/LightRAG": 3,
     "assistant-ui/assistant-ui": 1,
     "serengil/deepface": 1,
@@ -736,7 +835,6 @@
     "unclecode/crawl4ai": 2,
     "SWivid/F5-TTS": 1,
     "librespeed/speedtest": 1,
-    "HKUDS/RAG-Anything": 1,
     "akaunting/akaunting": 1,
     "dgtlmoon/changedetection.io": 1,
     "heyform/heyform": 1,
