@@ -1,10 +1,24 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-23T07:48:17.857494+00:00",
+  "generated_at": "2026-12-24T07:50:58.839656+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 378,
+  "contributions": 384,
   "merged_prs": [
+    {
+      "number": 91,
+      "title": "fix(html): decode character references once in the html2text filter",
+      "url": "https://github.com/ncarlier/readflow/pull/91",
+      "mergedAt": "2026-12-23T10:22:07Z",
+      "repository": {
+        "nameWithOwner": "ncarlier/readflow",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "ncarlier"
+        }
+      }
+    },
     {
       "number": 569,
       "title": "fix(parser): keep usable MinerU results when reading UTF-8 sidecars",
@@ -819,6 +833,7 @@
     }
   ],
   "projects": {
+    "ncarlier/readflow": 1,
     "HKUDS/RAG-Anything": 8,
     "HKUDS/LightRAG": 3,
     "assistant-ui/assistant-ui": 1,
