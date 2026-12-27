@@ -1,10 +1,108 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-26T07:47:33.132076+00:00",
+  "generated_at": "2026-12-27T07:45:00.313313+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 391,
+  "contributions": 403,
   "merged_prs": [
+    {
+      "number": 1828,
+      "title": "Preserve fractional baseline intercepts when parsing hOCR",
+      "url": "https://github.com/ocrmypdf/OCRmyPDF/pull/1828",
+      "mergedAt": "2026-12-27T05:39:59Z",
+      "repository": {
+        "nameWithOwner": "ocrmypdf/OCRmyPDF",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "ocrmypdf"
+        }
+      }
+    },
+    {
+      "number": 589,
+      "title": "fix(token-budget): preserve headers on padded Markdown pipe tables",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/589",
+      "mergedAt": "2026-12-27T01:15:07Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 588,
+      "title": "fix(audio): preserve single timed segments from custom ASR callbacks",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/588",
+      "mergedAt": "2026-12-27T01:15:07Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 587,
+      "title": "fix(video): discard temporary frames when JPEG encoding fails",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/587",
+      "mergedAt": "2026-12-27T01:15:07Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 603,
+      "title": "fix(batch): report cancelled folder workers without losing sibling results",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/603",
+      "mergedAt": "2026-12-27T01:15:07Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 602,
+      "title": "fix(resilience): reject non-finite backoff settings before retrying",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/602",
+      "mergedAt": "2026-12-27T01:15:07Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 2495,
+      "title": "fix(tavily): send negative site operators as excluded domains",
+      "url": "https://github.com/assafelovic/gpt-researcher/pull/2495",
+      "mergedAt": "2026-12-26T09:55:30Z",
+      "repository": {
+        "nameWithOwner": "assafelovic/gpt-researcher",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "assafelovic"
+        }
+      }
+    },
     {
       "number": 91,
       "title": "fix(html): decode character references once in the html2text filter",
@@ -833,8 +931,10 @@
     }
   ],
   "projects": {
+    "ocrmypdf/OCRmyPDF": 1,
+    "HKUDS/RAG-Anything": 13,
+    "assafelovic/gpt-researcher": 1,
     "ncarlier/readflow": 1,
-    "HKUDS/RAG-Anything": 8,
     "HKUDS/LightRAG": 3,
     "assistant-ui/assistant-ui": 1,
     "serengil/deepface": 1,
