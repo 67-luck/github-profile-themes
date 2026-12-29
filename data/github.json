@@ -1,10 +1,80 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-28T08:49:30.437000+00:00",
+  "generated_at": "2026-12-29T08:48:26.677887+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 408,
+  "contributions": 419,
   "merged_prs": [
+    {
+      "number": 627,
+      "title": "fix(query): include table footnotes when describing multimodal inputs",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/627",
+      "mergedAt": "2026-12-29T07:04:59Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 628,
+      "title": "fix(parser): reserve space for the output directory suffix on long filenames",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/628",
+      "mergedAt": "2026-12-29T07:04:59Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 634,
+      "title": "fix(video): release OpenCV captures when probing or decoding fails",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/634",
+      "mergedAt": "2026-12-29T02:13:43Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 626,
+      "title": "fix(tables): keep nested HTML rows intact across page boundaries",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/626",
+      "mergedAt": "2026-12-29T02:13:43Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
+    {
+      "number": 633,
+      "title": "fix(assets): insert local media paths before URL queries and fragments",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/633",
+      "mergedAt": "2026-12-29T01:57:58Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
     {
       "number": 1828,
       "title": "Preserve fractional baseline intercepts when parsing hOCR",
@@ -931,8 +1001,8 @@
     }
   ],
   "projects": {
+    "HKUDS/RAG-Anything": 18,
     "ocrmypdf/OCRmyPDF": 1,
-    "HKUDS/RAG-Anything": 13,
     "assafelovic/gpt-researcher": 1,
     "ncarlier/readflow": 1,
     "HKUDS/LightRAG": 3,
