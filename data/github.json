@@ -1,10 +1,24 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-29T08:48:26.677887+00:00",
+  "generated_at": "2026-12-30T08:36:19.939930+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 419,
+  "contributions": 420,
   "merged_prs": [
+    {
+      "number": 619,
+      "title": "fix(tables): preserve Unicode cell text when joining Markdown pages",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/619",
+      "mergedAt": "2026-12-30T01:20:01Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
     {
       "number": 627,
       "title": "fix(query): include table footnotes when describing multimodal inputs",
@@ -1001,7 +1015,7 @@
     }
   ],
   "projects": {
-    "HKUDS/RAG-Anything": 18,
+    "HKUDS/RAG-Anything": 19,
     "ocrmypdf/OCRmyPDF": 1,
     "assafelovic/gpt-researcher": 1,
     "ncarlier/readflow": 1,
