@@ -1,10 +1,24 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-30T08:36:19.939930+00:00",
+  "generated_at": "2026-12-31T08:34:07.687125+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 420,
+  "contributions": 424,
   "merged_prs": [
+    {
+      "number": 618,
+      "title": "fix(batch): keep queued files cancellable after folder initialization",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/618",
+      "mergedAt": "2026-12-31T01:15:25Z",
+      "repository": {
+        "nameWithOwner": "HKUDS/RAG-Anything",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "HKUDS"
+        }
+      }
+    },
     {
       "number": 619,
       "title": "fix(tables): preserve Unicode cell text when joining Markdown pages",
@@ -1015,7 +1029,7 @@
     }
   ],
   "projects": {
-    "HKUDS/RAG-Anything": 19,
+    "HKUDS/RAG-Anything": 20,
     "ocrmypdf/OCRmyPDF": 1,
     "assafelovic/gpt-researcher": 1,
     "ncarlier/readflow": 1,

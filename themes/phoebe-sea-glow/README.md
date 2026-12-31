@@ -37,7 +37,7 @@
 
 **Selected merged PRs**
 
-- **HKUDS/RAG-Anything** — [fix(tables): preserve Unicode cell text when joining Markdown pages #619](https://github.com/HKUDS/RAG-Anything/pull/619)
+- **HKUDS/RAG-Anything** — [fix(batch): keep queued files cancellable after folder initialization #618](https://github.com/HKUDS/RAG-Anything/pull/618)
 - **PrefectHQ/fastmcp** — [fix(resources): coerce template parameters from resolved hints #6471](https://github.com/PrefectHQ/fastmcp/pull/6471)
 - **agentscope-ai/agentscope** — [fix(formatter): drop an empty system prompt in AnthropicMultiAgentFormatter #3994](https://github.com/agentscope-ai/agentscope/pull/3994)
 
