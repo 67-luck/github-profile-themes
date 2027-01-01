@@ -1,10 +1,24 @@
 {
   "login": "67-luck",
-  "generated_at": "2026-12-31T08:34:07.687125+00:00",
+  "generated_at": "2027-01-01T08:53:26.005714+00:00",
   "repositories": 4,
   "stars": 1,
-  "contributions": 424,
+  "contributions": 425,
   "merged_prs": [
+    {
+      "number": 1364,
+      "title": "feat: edit a subscription from its details popup",
+      "url": "https://github.com/ellite/Wallos/pull/1364",
+      "mergedAt": "2026-12-31T23:10:59Z",
+      "repository": {
+        "nameWithOwner": "ellite/Wallos",
+        "isPrivate": false,
+        "isFork": false,
+        "owner": {
+          "login": "ellite"
+        }
+      }
+    },
     {
       "number": 618,
       "title": "fix(batch): keep queued files cancellable after folder initialization",
@@ -1029,6 +1043,7 @@
     }
   ],
   "projects": {
+    "ellite/Wallos": 1,
     "HKUDS/RAG-Anything": 20,
     "ocrmypdf/OCRmyPDF": 1,
     "assafelovic/gpt-researcher": 1,
